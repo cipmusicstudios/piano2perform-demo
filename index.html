@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="See how Piano2Perform turns piano MIDI into two-handed animation. Watch a virtual pianist and compare three camera angles.">
+  <title>Piano2Perform · AI Piano Performance Demo</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="cameras.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="./">
+        <img src="piano2perform-logo.png" width="33" height="33" alt="">
+        Piano2Perform
+      </a>
+      <nav aria-label="Demo sections">
+        <a href="#hands">Hand motion</a>
+        <a href="#cameras">Camera angles</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <h1 id="page-title">From piano MIDI<br>to <em>performance.</em></h1>
+        <p>Piano2Perform animates both hands from a piano MIDI file. Review the fingering, choose a camera angle, and render a performance video.</p>
+        <a class="primary-link" href="#hands">Watch the hands <span aria-hidden="true">↓</span></a>
+      </div>
+      <figure class="character">
+        <video controls playsinline muted preload="metadata" poster="mitsuha.jpg" aria-label="Virtual pianist performing Theme of Mitsuha">
+          <source src="mitsuha.mp4" type="video/mp4">
+          <a href="mitsuha.mp4">Download the virtual pianist clip</a>
+        </video>
+        <figcaption>
+          <span><strong>Theme of Mitsuha</strong><span class="secondary">Performed by Piano2Perform (AI)</span></span>
+          <a href="https://x.com/CeceWenPianoAI/status/2129651344890069087" aria-label="Watch the full Theme of Mitsuha performance on X">Full performance <span aria-hidden="true">↗</span></a>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="section" id="hands" aria-labelledby="hands-title">
+      <div class="section-header">
+        <h2 id="hands-title">Watch both hands</h2>
+        <p>From above, you can see finger placement, key contact, and how the wrists move between groups of notes.</p>
+      </div>
+      <figure class="clip hands-clip">
+        <video controls playsinline muted preload="metadata" poster="love-conditions.jpg" aria-label="Love Conditions two-handed piano animation from above">
+          <source src="love-conditions.mp4" type="video/mp4">
+          <a href="love-conditions.mp4">Download the hands clip</a>
+        </video>
+        <figcaption>
+          <strong>Love Conditions <span class="secondary title-cn" lang="zh-Hans">恋爱的条件</span></strong>
+          <span class="secondary">Overhead · 17 seconds</span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="section cameras" id="cameras" aria-labelledby="cameras-title">
+      <div class="section-header">
+        <h2 id="cameras-title">See Zoo from three angles</h2>
+        <p>Switch between overhead, the performer’s view, and a vertical side view.</p>
+      </div>
+      <div class="camera-controls" role="group" aria-label="Zoo camera angle">
+        <button type="button" data-camera="overhead" aria-pressed="true">Overhead</button>
+        <button type="button" data-camera="player" aria-pressed="false">Performer’s view</button>
+        <button type="button" data-camera="side" aria-pressed="false">Vertical side</button>
+      </div>
+      <figure class="clip camera-clip">
+        <video id="zoo-video" controls playsinline muted preload="metadata" poster="zoo-overhead.jpg" src="zoo-overhead.mp4" aria-label="Zoo, overhead view"></video>
+        <figcaption class="camera-caption">
+          <strong>Zoo</strong>
+          <span id="camera-label" class="secondary" aria-live="polite">Overhead · 16:9</span>
+        </figcaption>
+      </figure>
+      <noscript>
+        <p><a href="zoo-player.mp4">Performer’s view</a> · <a href="zoo-side.mp4">Vertical side view</a></p>
+      </noscript>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <span>Piano2Perform</span>
+      <span>Visual previews are silent.</span>
+      <a href="https://github.com/cipmusicstudios/piano2perform-demo">GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+  </footer>
+</body>
+</html>
